@@ -1,0 +1,16 @@
+# Ficheros del sistema operativo y temporales
+.DS_Store
+Thumbs.db
+*.log
+
+# Entornos virtuales y dependencias locales
+node_modules/
+venv/
+bin/
+obj/
+
+# Ficheros de configuración local y credenciales sensibles
+config.local.json
+secrets.env
+*.pem
+*.key
