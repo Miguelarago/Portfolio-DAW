@@ -1,6 +1,6 @@
 /**
  * @file Lógica del juego Buscaminas.
- * @author Alonso Mariblanca
+ * @author Miguel Aragones
  * @version 2.0.0
  *
  * @description
