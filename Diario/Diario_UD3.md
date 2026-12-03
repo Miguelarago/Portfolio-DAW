@@ -22,6 +22,6 @@ Ahora domino la diferencia entre servir contenido en texto plano y protegerlo me
 
 ## Ejercicios de la unidad
 
-1. [Apache: instalación, funcionamiento y conceptos](../Ejercicios/Apache/introduccion_apache.md)
-2. [Desarrollo: creación de una web personalizada](../Ejercicios/Apache/desarrollo_apache.md)
-3. [Memoria: implementación de HTTPS en Apache2](../Ejercicios/Apache/memoria_https_apache2.md)
+1.[Apache Introduccion](Apache/Introduccion.md)
+2.[Apache Desarrollo](Apache/Memoria.md)
+3.[Apache memoria https](Apache/desarrollo_apache.md)
