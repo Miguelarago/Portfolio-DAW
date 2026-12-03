@@ -1,6 +1,6 @@
 
-## 1.[Ejercicio Explicacion GiftHub](GitHub_Explicacion_Ejercicio/GitHub.md)
+## 1.[Ejercicio Explicacion GitHub](GitHubExplicacion/GitHub.md)
 
-## 2.[Lorem Fistrum](Lorem_Fistrum/LoremFistrum.md)
+## 2.[Chiquito de la calzada](Chiquito/Chiquito.md)
 
-## 3.[Evaluacion_uso_generador_documentacion](Evaluacion_uso_generador_documentacion/documentacion.pdf)
+## 3.[Evaluacion_uso_generador_documentacion](EvaluacionUsoGenerador/documentacion.pdf)
