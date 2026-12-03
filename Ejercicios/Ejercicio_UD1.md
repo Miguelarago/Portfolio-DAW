@@ -1,5 +1,5 @@
 
-## 1.[Ejercicio Explicacion GitHub](GitHubExplicacion/GitHub.md)
+## 1.[Ejercicio Explicacion GitHub](GitHubExplicacion/Github.md)
 
 ## 2.[Chiquito de la calzada](Chiquito/Chiquito.md)
 
